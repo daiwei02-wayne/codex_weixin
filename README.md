@@ -1,51 +1,102 @@
-# 任务通知助手
+<div align="center">
+  <img src="./docs/images/app-icon.png" width="128" alt="任务通知助手图标">
+  <h1>任务通知助手</h1>
+  <p><strong>离开电脑，也不错过 Codex 进度。</strong></p>
+  <p>把 Codex 每轮任务的开始、完成与异常中断发送到微信，让任务在后台跑，你照常去做别的事。</p>
+  <p>
+    <a href="https://github.com/daiwei02-wayne/codex_weixin/releases/latest"><img src="https://img.shields.io/github/v/release/daiwei02-wayne/codex_weixin?style=flat-square&label=最新版本&color=2f9d68" alt="最新版本"></a>
+    <img src="https://img.shields.io/badge/macOS-13%2B-111111?style=flat-square&logo=apple" alt="macOS 13 或更高版本">
+    <img src="https://img.shields.io/badge/Apple%20Silicon-arm64-f2a93b?style=flat-square" alt="Apple Silicon arm64">
+    <a href="https://github.com/daiwei02-wayne/codex_weixin/releases"><img src="https://img.shields.io/github/downloads/daiwei02-wayne/codex_weixin/total?style=flat-square&label=累计下载&color=2f9d68" alt="累计下载"></a>
+  </p>
+  <p>
+    <a href="https://github.com/daiwei02-wayne/codex_weixin/releases/latest"><strong>下载最新版本</strong></a>
+    ·
+    <a href="./CHANGELOG.md">查看版本记录</a>
+  </p>
+</div>
 
-让 Codex 的任务进度自动发送到微信。安装一个 macOS 菜单栏应用，连接微信并启用 Codex 通知后，每轮任务的开始、完成或异常中断都能及时收到提醒，不必一直守在电脑前。
+![任务通知助手“设置 → 关于”页面](./docs/images/about-overview.jpg)
 
-> 本仓库仅用于发布安装包、产品说明和版本记录，不公开产品源码。
+> [!NOTE]
+> 本仓库仅用于发布安装包、产品介绍和版本记录，不公开产品源码。
+
+## 为什么做这个工具
+
+Codex 执行稍长的任务时，人往往需要反复切回电脑确认进度。任务通知助手把这些状态变成微信提醒：绑定一次，之后安静地在 Mac 后台工作。任务开始、完成或意外停止时，你都能及时知道。
+
+| ↗ 任务进度到微信 | ◷ 用量与耗时统计 | ⌂ 数据留在本机 |
+| --- | --- | --- |
+| Codex 开始、完成或意外停止时自动提醒，不必反复回到电脑查看。 | 汇总每次任务的 Token 消耗和耗时，让今天与近 7 天的使用情况一眼可见。 | 设置、任务记录和统计数据保存在这台 Mac，默认不依赖额外的平台服务。 |
 
 ## 主要功能
 
-- **任务状态到微信**：Codex 每轮任务开始、完成或异常中断时自动通知。
-- **简单连接**：通过微信扫码完成绑定，并可发送测试通知确认配置。
-- **灵活提醒**：可分别控制任务开始、完成、中断及系统通知，并自定义通知文案。
-- **本机运行**：应用服务、SQLite 数据库、发送队列与运行日志均保存在 Mac 本机。
-- **隐私保护**：默认不发送提示词、代码、文件内容、完整路径或 Codex 最终回答。
-- **可靠投递**：网络暂时不可用时自动排队、重试和恢复，不阻塞 Codex 正常工作。
-- **状态概览**：在菜单栏查看连接状态、任务耗时与 Codex 用量信息。
+- **微信任务提醒**：自动发送任务开始、完成和异常中断通知。
+- **扫码完成连接**：使用微信扫码绑定，并可发送测试通知确认配置。
+- **提醒方式可控**：任务通知、系统通知以及不同通知时机均可独立开关。
+- **通知文案可定制**：内置多种通知风格，也可以继续修改具体文案。
+- **Codex 状态概览**：在菜单栏查看连接状态、任务耗时和 Codex 用量。
+- **可靠投递**：网络暂时不可用时自动排队、重试和恢复，不阻塞 Codex 工作。
+- **本机优先**：应用服务、SQLite 数据库、发送队列与运行日志都在 Mac 本机运行。
 
-## 系统要求
+## 安装与第一次通知
 
-- Apple Silicon Mac（M1、M2、M3、M4 或更新机型）
-- macOS 13 Ventura 或更高版本
-- 已安装并可正常使用 Codex
-- 可正常使用微信及网络连接
-
-## 安装与使用
-
-1. 前往 [Releases](https://github.com/daiwei02-wayne/codex_weixin/releases) 下载最新的 `.dmg` 安装包。
-2. 打开 DMG，将“任务通知助手”拖入“应用程序”。
-3. 从“应用程序”中打开任务通知助手，应用会驻留在菜单栏。
+1. 前往 [Releases](https://github.com/daiwei02-wayne/codex_weixin/releases/latest) 下载最新的 `.dmg` 安装包。
+2. 打开 DMG，将“任务通知助手”拖入 Finder 的“应用程序”文件夹。
+3. 按照下方说明完成 macOS 的首次打开授权，应用启动后会驻留在菜单栏。
 4. 点击“连接微信”，扫码并按页面提示完成绑定。
 5. 点击“开启 Codex 通知”，在 Codex 中确认一次插件信任。
-6. 发送测试通知；微信收到测试消息后即可正常使用。
+6. 点击“发送测试通知”；微信收到测试消息后即设置完成。
 
-## 首次打开提示
+### macOS 未签名应用授权
 
-当前版本尚未使用 Apple Developer ID 签名和公证。第一次启动时，macOS 可能显示“无法验证开发者”或“Apple 无法检查其是否包含恶意软件”。请先确认安装包来自本仓库，再按以下方式授权：
+> [!IMPORTANT]
+> 当前版本尚未使用 Apple Developer ID 签名和公证。第一次启动时，macOS 可能显示“无法验证开发者”或“Apple 无法检查其是否包含恶意软件”。请先确认安装包来自本仓库，再继续授权。
 
-1. 确认已将“任务通知助手”从 DMG 拖入 Finder 的“应用程序”文件夹，不要直接在 DMG 中运行。
-2. 在“应用程序”中找到“任务通知助手”，按住 Control 点击应用图标，选择“打开”。
-3. 在再次出现的提示框中点击“打开”。通常只需对当前版本确认一次。
-4. 如果提示框没有“打开”按钮，请打开“系统设置 → 隐私与安全性”，向下找到任务通知助手的拦截提示，点击“仍要打开”，再用登录密码或 Touch ID 确认。
-5. 应用成功启动后会出现在 macOS 菜单栏；之后继续完成微信连接和 Codex 通知配置。
+1. 确认应用已经从 DMG 拖入“应用程序”，不要直接在 DMG 中运行。
+2. 在“应用程序”中找到“任务通知助手”，按住 **Control** 点击应用图标，选择“打开”。
+3. 在再次出现的提示框中点击“打开”。通常每个版本只需要确认一次。
+4. 如果提示框没有“打开”按钮，请前往 **系统设置 → 隐私与安全性**，向下找到任务通知助手的拦截提示，点击“仍要打开”，再使用登录密码或 Touch ID 确认。
+5. 应用成功启动并出现在菜单栏后，继续完成微信连接和 Codex 通知配置。
 
-请仅从本仓库的 Releases 页面下载安装包，并可使用发布页提供的 SHA-256 校验值核对文件。
+请只从本仓库的 Releases 页面下载安装包。每个版本的发布页都提供 SHA-256，可用于核对下载文件。
 
 ## 数据与隐私
 
-任务通知助手不要求平台注册，也不使用产品自建的远端账号、云数据库或远端业务 API。微信是发送通知所必需的外部通道；配置、凭证、任务状态和发送记录均由本机应用管理。
+- 不要求平台注册，不使用产品自建的远端账号、云数据库或远端业务 API。
+- 默认不发送提示词、代码、文件内容、完整路径或 Codex 最终回答。
+- 微信是发送通知所必需的外部通道；配置、凭证、任务状态和发送记录由本机应用管理。
+- 通知服务发生故障时不会阻塞 Codex，待发送消息会留在本机队列中等待恢复。
+
+## 系统要求
+
+| 项目 | 要求 |
+| --- | --- |
+| Mac | Apple Silicon（M1 或更新机型） |
+| macOS | macOS 13 Ventura 或更高版本 |
+| Codex | 已安装并可正常使用 |
+| 网络与微信 | 用于连接微信和发送通知 |
+
+## 联系与支持
+
+使用中遇到问题，或者有希望增加的功能，欢迎联系开发者。反馈时附上 macOS 版本、Codex 版本和问题截图，可以更快定位。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./docs/images/developer-wechat.png" width="240" alt="添加开发者微信的二维码"><br>
+      <strong>问题反馈，扫码加微信</strong><br>
+      <sub>邮箱：<a href="mailto:494974325@qq.com">494974325@qq.com</a> · QQ：494974325</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./docs/images/sponsor-alipay.jpg" width="240" alt="支付宝赞助开发者一杯瑞幸咖啡二维码"><br>
+      <strong>支持持续开发</strong><br>
+      <sub>如果这个工具帮到了你，欢迎赞助开发者一杯瑞幸咖啡（9.9 元）。</sub>
+    </td>
+  </tr>
+</table>
 
 ## 版本记录
 
-详见 [CHANGELOG.md](./CHANGELOG.md)。
+- [v0.2.1：首个公开版本](./RELEASE_NOTES_v0.2.1.md)
+- [完整更新记录](./CHANGELOG.md)
