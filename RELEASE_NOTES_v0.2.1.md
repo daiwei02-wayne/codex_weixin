@@ -16,7 +16,7 @@
 
 ## 下载与兼容性
 
-- 安装包：`任务通知助手-0.2.1-arm64-未签名.dmg`
+- 安装包：`Task-Notifier-0.2.1-arm64-unsigned.dmg`
 - 处理器：Apple Silicon（arm64）
 - 系统：macOS 13 Ventura 或更高版本
 
@@ -33,7 +33,7 @@
 ## SHA-256
 
 ```text
-61c1553a6fa51f056e4ca281ed2a3c47ce887fdceebb0a3985d04ff4d4696534  任务通知助手-0.2.1-arm64-未签名.dmg
+61c1553a6fa51f056e4ca281ed2a3c47ce887fdceebb0a3985d04ff4d4696534  Task-Notifier-0.2.1-arm64-unsigned.dmg
 ```
 
 完整版本记录见 [CHANGELOG.md](https://github.com/daiwei02-wayne/codex_weixin/blob/main/CHANGELOG.md)。
