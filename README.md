@@ -4,10 +4,10 @@
   <p><strong>离开电脑，也不错过 Codex 进度。</strong></p>
   <p>把 Codex 每轮任务的开始、完成与异常中断发送到微信，让任务在后台跑，你照常去做别的事。</p>
   <p>
-    <a href="https://github.com/daiwei02-wayne/codex_weixin/releases/latest"><img src="https://img.shields.io/github/v/release/daiwei02-wayne/codex_weixin?style=flat-square&label=最新版本&color=2f9d68" alt="最新版本"></a>
+    <a href="https://github.com/daiwei02-wayne/codex_weixin/releases/latest"><img src="https://img.shields.io/github/v/release/daiwei02-wayne/codex_weixin?style=flat-square&label=release&color=2f9d68" alt="最新版本"></a>
     <img src="https://img.shields.io/badge/macOS-13%2B-111111?style=flat-square&logo=apple" alt="macOS 13 或更高版本">
     <img src="https://img.shields.io/badge/Apple%20Silicon-arm64-f2a93b?style=flat-square" alt="Apple Silicon arm64">
-    <a href="https://github.com/daiwei02-wayne/codex_weixin/releases"><img src="https://img.shields.io/github/downloads/daiwei02-wayne/codex_weixin/total?style=flat-square&label=累计下载&color=2f9d68" alt="累计下载"></a>
+    <a href="https://github.com/daiwei02-wayne/codex_weixin/releases"><img src="https://img.shields.io/github/downloads/daiwei02-wayne/codex_weixin/total?style=flat-square&label=downloads&color=2f9d68" alt="累计下载"></a>
   </p>
   <p>
     <a href="https://github.com/daiwei02-wayne/codex_weixin/releases/latest"><strong>下载最新版本</strong></a>
