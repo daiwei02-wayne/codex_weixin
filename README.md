@@ -98,6 +98,7 @@ Codex 执行稍长的任务时，人往往需要反复切回电脑确认进度�
 
 ## 版本记录
 
+- [v0.2.3：套餐识别与自动更新](./RELEASE_NOTES_v0.2.3.md)
 - [v0.2.2：微信通道稳定性更新](./RELEASE_NOTES_v0.2.2.md)
 - [v0.2.1：首个公开版本](./RELEASE_NOTES_v0.2.1.md)
 - [完整更新记录](./CHANGELOG.md)
