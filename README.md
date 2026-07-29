@@ -98,6 +98,7 @@ Codex 执行稍长的任务时，人往往需要反复切回电脑确认进度�
 
 ## 版本记录
 
+- [v0.2.7：Hermes 协议参数与重试收敛](./RELEASE_NOTES_v0.2.7.md)
 - [v0.2.6：Hermes 微信状态机重构](./RELEASE_NOTES_v0.2.6.md)
 - [v0.2.5：微信通道与队列可靠性修复](./RELEASE_NOTES_v0.2.5.md)
 - [v0.2.4：用量概览界面优化](./RELEASE_NOTES_v0.2.4.md)
