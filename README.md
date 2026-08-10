@@ -98,6 +98,7 @@ Codex 执行稍长的任务时，人往往需要反复切回电脑确认进度�
 
 ## 版本记录
 
+- [v0.3.0：微信主动通知发送链路独立化](./RELEASE_NOTES_v0.3.0.md)
 - [v0.2.9：DMG 拖拽安装入口修复](./RELEASE_NOTES_v0.2.9.md)
 - [v0.2.8：OpenClaw 协议恢复与任务计数修复](./RELEASE_NOTES_v0.2.8.md)
 - [v0.2.7：Hermes 协议参数与重试收敛](./RELEASE_NOTES_v0.2.7.md)
