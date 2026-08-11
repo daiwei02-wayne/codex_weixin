@@ -2,7 +2,7 @@
   <img src="./docs/images/app-icon.png" width="128" alt="任务通知助手图标">
   <h1>任务通知助手</h1>
   <p><strong>离开电脑，也不错过 Codex 进度。</strong></p>
-  <p>把 Codex 每轮任务的开始、完成与异常中断发送到微信，让任务在后台跑，你照常去做别的事。</p>
+  <p>把 Codex 每轮任务的开始、完成、异常中断与额度变化发送到微信，让任务在后台跑，你照常去做别的事。</p>
   <p>
     <a href="https://github.com/daiwei02-wayne/codex_weixin/releases/latest"><img src="https://img.shields.io/github/v/release/daiwei02-wayne/codex_weixin?style=flat-square&label=release&color=2f9d68" alt="最新版本"></a>
     <img src="https://img.shields.io/badge/macOS-13%2B-111111?style=flat-square&logo=apple" alt="macOS 13 或更高版本">
@@ -23,7 +23,7 @@
 
 ## 为什么做这个工具
 
-Codex 执行稍长的任务时，人往往需要反复切回电脑确认进度。任务通知助手把这些状态变成微信提醒：绑定一次，之后安静地在 Mac 后台工作。任务开始、完成或意外停止时，你都能及时知道。
+Codex 执行稍长的任务时，人往往需要反复切回电脑确认进度。任务通知助手把这些状态变成微信提醒：绑定一次，之后安静地在 Mac 后台工作。任务开始、完成、意外停止或额度发生变化时，你都能及时知道。
 
 | ↗ 任务进度到微信 | ◷ 用量与耗时统计 | ⌂ 数据留在本机 |
 | --- | --- | --- |
@@ -32,6 +32,7 @@ Codex 执行稍长的任务时，人往往需要反复切回电脑确认进度�
 ## 主要功能
 
 - **微信任务提醒**：自动发送任务开始、完成和异常中断通知。
+- **额度变化提醒**：通知可用重置次数新增或使用、额度窗口自动重置以及官方临时恢复额度。
 - **扫码完成连接**：使用微信扫码绑定，并可发送测试通知确认配置。
 - **提醒方式可控**：任务通知、系统通知以及不同通知时机均可独立开关。
 - **通知文案可定制**：内置多种通知风格，也可以继续修改具体文案。
@@ -98,6 +99,7 @@ Codex 执行稍长的任务时，人往往需要反复切回电脑确认进度�
 
 ## 版本记录
 
+- [v0.3.2：Codex 额度与重置变化微信通知](./RELEASE_NOTES_v0.3.2.md)
 - [v0.3.1：Codex 账号与套餐后台缓存刷新](./RELEASE_NOTES_v0.3.1.md)
 - [v0.3.0：微信主动通知发送链路独立化](./RELEASE_NOTES_v0.3.0.md)
 - [v0.2.9：DMG 拖拽安装入口修复](./RELEASE_NOTES_v0.2.9.md)
